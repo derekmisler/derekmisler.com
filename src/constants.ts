@@ -259,7 +259,7 @@ export const currentCareers = [
       'Embedded with Docker\u2019s AI Governance team as the sole frontend lead on one of the company\u2019s top priorities, supporting a major enterprise contract. Ramped on an unfamiliar codebase in days, took ownership of the blocking workstream, and moved the team from behind schedule to ahead of it while coaching its junior frontend engineer.',
       'Without any mandate, mapped ownership across the entire docker/frontends monorepo after its framework package lost its owner, surfacing single-\u2060engineer risk on security-\u2060critical auth and IAM surfaces, then wrote a five-\u2060phase, twelve-\u2060month technical plan targeting 15-25 engineer-\u2060hours/week of structural debt. Leadership responded by creating a Front-\u2060end Web Platform Chapter of senior engineers from several teams, which I help run.',
       'Created and rolled out docker-agent-action (Docker\u2019s AI-assisted PR review platform) across 100+ repositories, shepherding 60+ migration PRs; hardened its security (org app token, an OIDC fix for every caller repo), open-sourced it under Apache 2.0, and built self-serve onboarding so any team can adopt it without manual setup.',
-      'Led engineering on Gordon 2.0, Docker\u2019s AI assistant shipping to millions of Desktop users; the performance patterns set there (virtualized rendering, memoized selectors) became the team\u2019s standard.',
+      'Led Gordon 2.0, Docker\u2019s AI assistant, setting the team\u2019s performance patterns, then brought it to Docker Hub.',
       'Tech lead on the Electron-based UI platform for Docker\u2019s agent tooling (monorepo, CI/CD, design system integration, test infrastructure); its shadcn + Tailwind decision resolved a company-wide component framework debate and was adopted as the standard across Docker\u2019s frontend codebase.',
       'Shipped single sign-on from Docker Hub into Docker\u2019s agent platform: a Go session reader (HMAC, AES-GCM, JWT verification) with a fallback path that cannot regress sign-in, plus infrastructure changes in four repos owned by other teams.',
       'Rebuilt the AI Governance network policy editor so policies at the 250-rule limit no longer freeze the page, and closed several paths that let users launch sandboxes without their org\u2019s mandatory policies.',
@@ -268,7 +268,7 @@ export const currentCareers = [
       'Delivered secure telemetry pipelines (event schema design, CI validation, dashboards) to improve observability and product decision-making.',
       'Led front-\u2060end architecture for an enterprise Insights dashboard, referenced in customer adoption and sales enablement outcomes.',
     ],
-    resume: [0, 1, 2, 4],
+    resume: [0, 1, 2, 3, 4],
     link: 'https://www.docker.com',
   },
   {

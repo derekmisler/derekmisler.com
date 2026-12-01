@@ -34,7 +34,6 @@ h1,
 h2,
 h3,
 strong,
-.role,
 .dates {
   font-family: Recursive, sans-serif;
   font-weight: normal;
@@ -124,12 +123,6 @@ a {
 
 h3 a {
   text-decoration: none;
-}
-
-.role {
-  font-size: 1.3rem;
-  color: var(--fg-muted);
-  margin: 0.3rem 0 0.4rem;
 }
 
 .links {

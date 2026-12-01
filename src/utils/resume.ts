@@ -4,7 +4,6 @@ import {
   description,
   education,
   fullName,
-  jobTitle,
   pastCareers,
   skills,
   socialId,
@@ -32,8 +31,6 @@ const groups = (entries: [string, string[]][]) =>
 
 export const resumeMd = [
   `# ${fullName}`,
-  '',
-  `<p class="role">${jobTitle}</p>`,
   '',
   `<p class="links">${links.map(([href, label]) => `<a href="${href}">${label}</a>`).join(' ')}</p>`,
   '',

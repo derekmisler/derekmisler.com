@@ -85,7 +85,7 @@ export const jobTitle = 'Senior Software Engineer';
 // SEO
 export const title = 'Staff-Level Front-End Engineer | AI Agent Tooling | Design Systems & Accessibility';
 export const description =
-  'Front-end engineer at Docker based in Arlington, VA. I led Gordon 2.0, Docker\u2019s AI assistant for millions of Desktop users, lead frontend work on AI Governance, and created the AI code review that runs on 100+ Docker repositories, with React, TypeScript, Go, and accessibility-first practices.';
+  'Front-end engineer at Docker based in Arlington, VA. I led Gordon 2.0, Docker\u2019s AI assistant for millions of Desktop users, now lead frontend work on AI Governance, and created the AI code review that runs on 100+ Docker repositories, with React, TypeScript, Go, and accessibility-first practices.';
 
 // Social
 export const socialId = 'derekmisler';

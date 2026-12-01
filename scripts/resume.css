@@ -34,7 +34,6 @@ h1,
 h2,
 h3,
 strong,
-.role,
 .dates {
   font-family: Recursive, sans-serif;
   font-weight: normal;
@@ -62,8 +61,16 @@ h1 {
     'MONO' 0,
     'CASL' 0,
     'slnt' 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1.5rem;
   border-top: calc(var(--rule) * 2) solid var(--accent);
   padding-top: 0.5rem;
+  margin-bottom: 0.5rem;
 }
 
 h2 {
@@ -110,6 +117,10 @@ h2 + ul {
   column-gap: 1.5rem;
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
 h2 + ul li {
   margin: 0 0 0.3rem;
 }
@@ -126,16 +137,12 @@ h3 a {
   text-decoration: none;
 }
 
-.role {
-  font-size: 1.3rem;
-  color: var(--fg-muted);
-  margin: 0.3rem 0 0.4rem;
-}
-
 .links {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-rows: auto auto;
+  grid-auto-flow: column;
   gap: 0.25rem 1.2rem;
+  margin: 0;
 }
 
 .dates {

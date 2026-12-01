@@ -40,7 +40,7 @@ const content: Content[] = [
     id: navItems.contact.slug,
     label: navItems.contact.label,
     poster: navItems.contact.label,
-    lead: [{ text: 'Say hello.' }],
+    lead: [{ text: 'Based in Arlington,\u00a0VA. Say hello.' }],
     links: [...contact, agentLink],
   },
 ];

@@ -25,7 +25,7 @@ export const statements = [
     period: 'Docker, frontend platform',
     headline: 'A twelve-⁠month plan for the monorepo behind Docker’s web apps.',
     detail:
-      'When a Staff engineer left, the framework under all five production web apps lost its owner. Nobody asked, so I mapped ownership across the whole monorepo, flagged the security-⁠critical auth and IAM surfaces resting on a single engineer, and wrote a five-⁠phase plan to pay down an estimated 15 to 25 engineer-⁠hours a week of structural debt. Leadership responded by creating a Front-⁠end Web Platform Chapter: senior engineers from several teams who now spend part of their time owning the platform, me included. Along the way I re-⁠architected the design system’s SSR theming so every route has a safe migration path, and set one testing pattern across every major app, enforced by a custom ESLint rule.',
+      'When a Staff engineer left, the framework under all five production web apps lost its owner. Nobody asked, so I mapped ownership across the monorepo, flagged the security-\u2060critical auth and IAM surfaces resting on one engineer, and wrote a five-\u2060phase plan to pay down an estimated 15 to 25 engineer-\u2060hours a week of structural debt. Leadership responded by creating a Front-\u2060end Web Platform Chapter, which I help run. I also own the Agent Catalog\u2019s infrastructure, from Terraform to Docker Hub publishing.',
   },
   {
     ...navItems.review,
@@ -33,15 +33,15 @@ export const statements = [
     period: 'Docker',
     headline: 'AI code review on 100+ repositories.',
     detail:
-      'Created docker-⁠agent-⁠action, rolled it out across Docker engineering, and open-⁠sourced it under Apache 2.0. Shepherded 60+ migration PRs for the v2 rollout, fixed an IAM condition that broke OIDC for every repo calling it, and swapped a personal access token for an org app token. A self-⁠serve onboarding skill lets any team adopt it without manual setup.',
+      'Created docker-\u2060agent-\u2060action, rolled it out across Docker engineering, and open-\u2060sourced it under Apache 2.0. Several agents review each PR and leave inline comments, with anti-\u2060hallucination guardrails and a loop that learns from reviewer feedback. Engineers have told me they prefer it to Codex and Copilot. A self-\u2060serve onboarding skill lets any team adopt it. I also reviewed about 468 PRs in FY2025 and mentored engineers on Desktop Insights and Docker Hub in Desktop.',
   },
   {
     ...navItems.gordon,
-    poster: 'Gordon 2.0',
+    poster: 'Millions of users',
     period: 'Docker, Feb 2024 to now',
-    headline: 'An AI assistant for millions of Docker Desktop users.',
+    headline: 'Docker\u2019s AI assistant, in Desktop and on Docker Hub.',
     detail:
-      'Owned the hardest cross-⁠component work on Gordon 2.0, and the performance patterns I set there (virtualized rendering, memoized selectors) became the team’s standard. As tech lead on Docker’s agent app, my call on shadcn + Tailwind settled a company-⁠wide component framework debate with a working proof of concept, and the design system team adopted it across Docker’s frontend codebase.',
+      'Led Gordon 2.0 in Docker Desktop, shipped to millions of users: performance work, tool call visualizations, a pop-\u2060out window, session history, and preview modals. The performance patterns I set (virtualized rendering, memoized selectors) became the team\u2019s standard. On Docker Hub, I built its drawer shared across two web apps, sessions that carry across subdomains, deep links into Desktop, analytics, and token usage limits, and wrote its system prompt.',
   },
   {
     ...navItems.earlier,
@@ -57,7 +57,7 @@ export const statements = [
     period: 'BFA, Graphic Design',
     headline: 'The design background never left.',
     detail:
-      'It started at 13, tinkering with web pages until they worked, then a BFA in graphic design and freelance sites for local businesses. Typography, layout, and visual hierarchy still shape the interfaces and systems I build.',
+      'It started at 13, tinkering with web pages until they worked, then a BFA in graphic design and freelance sites for local businesses. Typography, layout, and visual hierarchy still shape the interfaces and systems I build. As tech lead on Docker\u2019s agent app, I built a shadcn + Tailwind proof of concept that influenced the design system team\u2019s choice of Radix UI. That choice settled a company-\u2060wide component framework debate. Accessibility passes are a standard part of the features I ship.',
   },
 ] satisfies { slug: string; label: string; poster: string; period: string; headline: string; detail: string }[];
 
@@ -68,7 +68,7 @@ export const intro = [
   { text: ' at ' },
   { text: 'Docker', href: 'https://www.docker.com' },
   {
-    text: '. 15+ years shipping production systems, and these days setting technical direction across teams, from monorepo architecture to the AI code review that runs on 100+ repositories.',
+    text: ', in TypeScript, React, and Go. 15+ years shipping production systems, and these days setting technical direction across teams, from Docker\u2019s AI assistant and monorepo architecture to the AI code review that runs on 100+ repositories.',
   },
 ] satisfies { text: string; strong?: boolean; href?: string }[];
 
@@ -85,7 +85,7 @@ export const jobTitle = 'Senior Software Engineer';
 // SEO
 export const title = 'Staff-Level Front-End Engineer | AI Agent Tooling | Design Systems & Accessibility';
 export const description =
-  'Front-end engineer at Docker based in Arlington, VA. I lead frontend work on AI Governance, set technical direction for Docker\u2019s frontend monorepo, and created the AI code review that runs on 100+ Docker repositories, with React, TypeScript, and accessibility-first practices.';
+  'Front-end engineer at Docker based in Arlington, VA. I lead frontend work on AI Governance and set technical direction for Docker\u2019s frontend monorepo. I led Gordon 2.0, Docker\u2019s AI assistant for millions of Desktop users, and created the AI code review that runs on 100+ Docker repositories. React, TypeScript, Go, and accessibility-first practices.';
 
 // Social
 export const socialId = 'derekmisler';
@@ -108,7 +108,10 @@ export const recruiterNote = {
   pitch: [
     'Front-end engineer with 15+ years of experience, building AI governance and agent tooling at Docker. Staff-level lead at Transfix before that.',
     'Sole frontend lead on one of Docker\u2019s top priorities; moved the team from behind schedule to ahead of it.',
-    'Created the AI code review platform that runs on 100+ Docker repositories, and open-sourced it.',
+    'Created the AI code review platform that runs on 100+ Docker repositories (multi-agent review, inline comments, feedback learning, anti-hallucination guardrails), and open-sourced it.',
+    'Led Gordon 2.0, Docker\u2019s AI assistant in Docker Desktop, shipped to millions of Docker Desktop users.',
+    'Sole owner of the Agent Catalog infrastructure: S3 through Terraform, CI/CD, CloudFront invalidation, Docker Hub publishing.',
+    'Works in TypeScript and React, Go, Cloudflare Workers, and GitHub Actions.',
     'With no mandate, mapped ownership of Docker\u2019s frontend monorepo and wrote the twelve-month plan that led leadership to create a cross-team Front-end Web Platform Chapter.',
     'Cut LCP by 55% at Patreon by leading the front-end side of a Next.js migration.',
     'Trained in graphic design, so the interfaces ship polished.',
@@ -121,7 +124,8 @@ export const recruiterNote = {
  * High-level "about" bullets to feature near the top of the page.
  */
 export const highlights = [
-  'Senior engineer at Docker working across team lines: sole frontend lead on AI Governance, creator of the AI code review platform used by 100+ repositories, and author of the frontend monorepo\u2019s twelve-\u2060month technical plan.',
+  'Senior engineer at Docker working across team lines: led Gordon 2.0, Docker\u2019s AI assistant for millions of Desktop users; sole frontend lead on AI Governance; creator of the AI code review platform used by 100+ repositories; and author of the frontend monorepo\u2019s twelve-\u2060month technical plan.',
+  'Sole owner of Docker\u2019s Agent Catalog infrastructure: S3 through Terraform, CI/CD, CloudFront invalidation, and Docker Hub publishing.',
   'Led Patreon\u2019s migration to Next.js and a modern front-\u2060end platform, reducing LCP by 55% while preserving rollout safety and accessibility.',
   'First front-\u2060end engineer and later Staff-\u2060level lead at Transfix, defining web + mobile architecture, shared libraries, and engineering standards.',
   'Blend strong design craft (typography, layout, interaction) with 15+ years of engineering to ship inclusive, polished product surfaces reliably.',
@@ -141,17 +145,6 @@ export const skills = [
     ],
   ],
   [
-    'AI & Agent Systems',
-    [
-      'AI Agent Development',
-      'LLM Integration',
-      'Agent Orchestration',
-      'Prompt Engineering',
-      'Agent Security & Guardrails',
-      'AI-Powered Developer Tools',
-    ],
-  ],
-  [
     'Product & UX',
     [
       'UI/UX Design',
@@ -161,6 +154,17 @@ export const skills = [
       'Interaction Design',
       'Design Tokens',
       'Visual Hierarchy',
+    ],
+  ],
+  [
+    'AI & Agent Systems',
+    [
+      'AI Agent Development',
+      'LLM Integration',
+      'Agent Orchestration',
+      'Prompt Engineering',
+      'Agent Security & Guardrails',
+      'AI-Powered Developer Tools',
     ],
   ],
   [
@@ -179,7 +183,18 @@ export const tools = [
   ['Core Stack', ['TypeScript', 'JavaScript', 'React', 'Next.js', 'Electron', 'Node.js', 'Web Components']],
   [
     'Platform & Infra',
-    ['Docker', 'Nx', 'Monorepos', 'CI/CD', 'GitHub Actions', 'CloudFront', 'S3', 'Telemetry Pipelines'],
+    [
+      'Docker',
+      'Nx',
+      'Monorepos',
+      'CI/CD',
+      'GitHub Actions',
+      'Cloudflare Workers',
+      'Terraform',
+      'CloudFront',
+      'S3',
+      'Telemetry Pipelines',
+    ],
   ],
   [
     'AI & Agents',
@@ -242,18 +257,19 @@ export const currentCareers = [
     endDate: undefined,
     accomplishments: [
       'Embedded with Docker\u2019s AI Governance team as the sole frontend lead on one of the company\u2019s top priorities, supporting a major enterprise contract. Ramped on an unfamiliar codebase in days, took ownership of the blocking workstream, and moved the team from behind schedule to ahead of it while coaching its junior frontend engineer.',
-      'Without any mandate, mapped ownership across the entire docker/frontends monorepo after its framework package lost its owner, surfacing single-\u2060engineer risk on security-\u2060critical auth and IAM surfaces, then wrote a five-\u2060phase, twelve-\u2060month technical plan targeting 15-25 engineer-\u2060hours/week of structural debt. Leadership responded by creating a Front-\u2060end Web Platform Chapter of senior engineers from several teams, which I help run.',
-      'Created and rolled out docker-agent-action (Docker\u2019s AI-assisted PR review platform) across 100+ repositories, shepherding 60+ migration PRs; hardened its security (org app token, an OIDC fix for every caller repo), open-sourced it under Apache 2.0, and built self-serve onboarding so any team can adopt it without manual setup.',
-      'Led engineering on Gordon 2.0, Docker\u2019s AI assistant shipping to millions of Desktop users; the performance patterns set there (virtualized rendering, memoized selectors) became the team\u2019s standard.',
-      'Tech lead on the Electron-based UI platform for Docker\u2019s agent tooling (monorepo, CI/CD, design system integration, test infrastructure); its shadcn + Tailwind decision resolved a company-wide component framework debate and was adopted as the standard across Docker\u2019s frontend codebase.',
+      'Without any mandate, mapped ownership across the entire docker/frontends monorepo after its framework package lost its owner, surfacing single-\u2060engineer risk on security-\u2060critical auth and IAM surfaces, then wrote a five-\u2060phase, twelve-\u2060month technical plan targeting 15 to 25 engineer-\u2060hours a week of structural debt. Leadership responded by creating a Front-\u2060end Web Platform Chapter of senior engineers from several teams, which I help run.',
+      'Created and rolled out docker-agent-action (Docker\u2019s AI-\u2060assisted PR review platform) across 100+ repositories, shepherding 60+ migration PRs; hardened its security (org app token, an OIDC fix for every caller repo), open-\u2060sourced it under Apache 2.0, and built self-serve onboarding so any team can adopt it without manual setup.',
+      'Led Gordon 2.0, Docker\u2019s AI assistant for millions of Desktop users; its performance patterns became the team\u2019s standard. On Docker Hub, built its shared drawer, cross-\u2060subdomain sessions, and token usage limits.',
+      'Tech lead on Docker\u2019s agent app (Electron, monorepo, CI/CD, design system integration, test infrastructure); its shadcn + Tailwind proof of concept influenced the design system team\u2019s choice of Radix UI, which settled a company-\u2060wide component framework debate.',
       'Shipped single sign-on from Docker Hub into Docker\u2019s agent platform: a Go session reader (HMAC, AES-GCM, JWT verification) with a fallback path that cannot regress sign-in, plus infrastructure changes in four repos owned by other teams.',
       'Rebuilt the AI Governance network policy editor so policies at the 250-rule limit no longer freeze the page, and closed several paths that let users launch sandboxes without their org\u2019s mandatory policies.',
       'Re-architected design system theming on an Emotion cache (SSR caching, dark mode flash, CSS layer order) to give every route a safe migration path, and standardized userEvent testing across every major app with a custom ESLint rule.',
       'Took over ownership, unblocked, and shipped Bulk Deployment for Docker Desktop, enabling enterprise IT teams to configure and distribute Docker at scale across platforms.',
       'Delivered secure telemetry pipelines (event schema design, CI validation, dashboards) to improve observability and product decision-making.',
-      'Led front-\u2060end architecture for an enterprise Insights dashboard, referenced in customer adoption and sales enablement outcomes.',
+      'Lead the front end of Desktop Insights, a cross-\u2060team admin dashboard.',
+      'Reviewed about 468 PRs in FY2025 and mentored engineers on Desktop Insights and Docker Hub in Desktop.',
     ],
-    resume: [0, 1, 2, 4],
+    resume: [0, 1, 2, 3, 4],
     link: 'https://www.docker.com',
   },
   {
@@ -280,7 +296,7 @@ export const currentCareers = [
     startDate: 'Mar 2020',
     endDate: 'Jan 2022',
     accomplishments: [
-      'Unified decoupled SPA and third-party marketing site into cohesive Django/React app; migrated front-\u2060end to monorepo.',
+      'Unified decoupled SPA and third-party marketing site into cohesive Django/React app; migrated the front end to a monorepo.',
       'Built custom server-rendering with Webpack, React, and Node.js for marketing site.',
       'Led internal design system built on Base Web component library (open-source contributor).',
       'Mentored full-\u2060stack engineers using Agile and Shape Up methodologies.',

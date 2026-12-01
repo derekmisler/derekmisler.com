@@ -15,7 +15,8 @@ const email = contact.find(({ href }) => href.startsWith('mailto:'))?.href.repla
 
 const profiles = contact
   .filter(({ href }) => href.startsWith('https://'))
-  .map(({ href }) => [href, href.replace(/^https:\/\/(www\.)?|\/$/g, '')]);
+  .map(({ href }) => [href, href.replace(/^https:\/\/(www\.)?|\/$/g, '')])
+  .toSorted(([, a], [, b]) => a.localeCompare(b));
 
 const links = [[`https://${socialId}.com`, `${socialId}.com`], [`mailto:${email}`, email], ...profiles];
 

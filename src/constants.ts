@@ -145,17 +145,6 @@ export const skills = [
     ],
   ],
   [
-    'AI & Agent Systems',
-    [
-      'AI Agent Development',
-      'LLM Integration',
-      'Agent Orchestration',
-      'Prompt Engineering',
-      'Agent Security & Guardrails',
-      'AI-Powered Developer Tools',
-    ],
-  ],
-  [
     'Product & UX',
     [
       'UI/UX Design',
@@ -165,6 +154,17 @@ export const skills = [
       'Interaction Design',
       'Design Tokens',
       'Visual Hierarchy',
+    ],
+  ],
+  [
+    'AI & Agent Systems',
+    [
+      'AI Agent Development',
+      'LLM Integration',
+      'Agent Orchestration',
+      'Prompt Engineering',
+      'Agent Security & Guardrails',
+      'AI-Powered Developer Tools',
     ],
   ],
   [

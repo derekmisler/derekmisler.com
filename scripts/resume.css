@@ -61,8 +61,16 @@ h1 {
     'MONO' 0,
     'CASL' 0,
     'slnt' 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1.5rem;
   border-top: calc(var(--rule) * 2) solid var(--accent);
   padding-top: 0.5rem;
+  margin-bottom: 0.5rem;
 }
 
 h2 {
@@ -126,9 +134,10 @@ h3 a {
 }
 
 .links {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: auto auto;
   gap: 0.25rem 1.2rem;
+  margin: 0;
 }
 
 .dates {

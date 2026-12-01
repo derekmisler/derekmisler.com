@@ -30,9 +30,7 @@ const groups = (entries: [string, string[]][]) =>
   entries.map(([category, items]) => `- **${category}:** ${items.join(', ')}`);
 
 export const resumeMd = [
-  `# ${fullName}`,
-  '',
-  `<p class="links">${links.map(([href, label]) => `<a href="${href}">${label}</a>`).join(' ')}</p>`,
+  `<header><h1>${fullName}</h1><p class="links">${links.map(([href, label]) => `<a href="${href}">${label}</a>`).join(' ')}</p></header>`,
   '',
   `${plain(description)} ${education.title}, ${education.location}.`,
   '',

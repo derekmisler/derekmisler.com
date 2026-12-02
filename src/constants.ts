@@ -33,7 +33,7 @@ export const statements = [
     period: 'Docker',
     headline: 'AI code review on 100+ repositories.',
     detail:
-      'Created docker-\u2060agent-\u2060action, rolled it out across Docker engineering, and open-\u2060sourced it under Apache 2.0. Several agents review each PR and leave inline comments, with anti-\u2060hallucination guardrails and a loop that learns from reviewer feedback. Engineers have told me they prefer it to Codex and Copilot. A self-\u2060serve onboarding skill lets any team adopt it. Beyond the action, I own the Agent Catalog\u2019s infrastructure, from Terraform to Docker Hub publishing.',
+      'Created docker-\u2060agent-\u2060action, rolled it out across Docker engineering, and open-\u2060sourced it under Apache 2.0. Several agents review each PR and leave inline comments, with anti-\u2060hallucination guardrails and a loop that learns from reviewer feedback. Engineers have told me they prefer it to Codex and Copilot. A self-\u2060serve onboarding skill lets any team adopt it.',
   },
   {
     ...navItems.gordon,

@@ -83,7 +83,8 @@ export const fullName = `${firstName} ${lastName}`;
 export const jobTitle = 'Senior Software Engineer';
 
 // SEO
-export const title = 'Staff-Level Full-Stack Engineer & Front-End Specialist | AI Agent Tooling | Design Systems & Accessibility';
+export const title =
+  'Staff-Level Full-Stack Engineer & Front-End Specialist | AI Agent Tooling | Design Systems & Accessibility';
 export const description =
   'Full-stack engineer and front-end specialist at Docker, based in Arlington, VA. I lead frontend work on AI Governance and also ship Go and Terraform. I led Gordon 2.0, Docker\u2019s AI assistant for millions of Desktop users, and created the AI code review that runs on 100+ Docker repositories. React, TypeScript, Go, and accessibility-first practices.';
 

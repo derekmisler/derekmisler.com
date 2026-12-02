@@ -227,7 +227,10 @@ export const tools = [
     ],
   ],
   ['Observability & Ops', ['Sigma', 'DataDog', 'Sentry', 'Structured Logging', 'Metrics & Dashboards']],
-  ['Languages & Ecosystem', ['Go', 'Python', 'Remix', 'Astro', 'React Native', 'Redux Toolkit', 'Jotai']],
+  [
+    'Languages & Ecosystem',
+    ['Go', 'Python', 'Java', 'Ruby', 'Rails', 'Django', 'Remix', 'Astro', 'React Native', 'Redux Toolkit', 'Jotai'],
+  ],
   ['Design', ['Figma', 'Tailwind CSS', 'Adobe Creative Cloud', 'Base Web', 'Shadcn/UI']],
 ] satisfies [string, string[]][];
 

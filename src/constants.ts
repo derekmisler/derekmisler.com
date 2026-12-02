@@ -49,7 +49,7 @@ export const statements = [
     period: 'Patreon 2022 to 2023, Cadre 2020 to 2022, Transfix 2016 to 2020',
     headline: '55% lower LCP at Patreon.',
     detail:
-      'Led the front-\u2060end workstream of a full migration from Flask to Next.js, with better developer experience, TypeScript and documentation, and modern testing. Built its rollout guardrails (percentage-\u2060based feature flags, alerting, dashboards) and created \u201cFront-\u2060End 101\u201d onboarding for new engineers. Before that, senior engineer to tech lead at Cadre, and first front-\u2060end engineer to Staff-\u2060level lead at Transfix.',
+      'Led the front-\u2060end workstream of a full migration from Flask to Next.js, with better developer experience, TypeScript and documentation, and modern testing. Built its rollout guardrails (percentage-\u2060based feature flags, alerting, dashboards) and created \u201cFront-\u2060End 101\u201d onboarding for new engineers. Before that, senior engineer to tech lead at Cadre, and first front-\u2060end engineer to Staff-\u2060level lead at Transfix, where I also led the mobile team.',
   },
   {
     ...navItems.design,

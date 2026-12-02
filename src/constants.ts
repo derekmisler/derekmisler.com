@@ -57,7 +57,7 @@ export const statements = [
     period: 'BFA, Graphic Design',
     headline: 'The design background never left.',
     detail:
-      'It started at 13, tinkering with web pages until they worked, then a BFA in graphic design and freelance sites for local businesses. Typography, layout, and visual hierarchy still shape the interfaces and systems I build. As tech lead on Docker\u2019s agent app, I built a shadcn + Tailwind proof of concept that influenced the design system team\u2019s choice of Radix UI. That choice settled a company-\u2060wide component framework debate. Accessibility passes are a standard part of the features I ship.',
+      'It started at 13, tinkering with web pages until they worked, then a BFA in graphic design and freelance sites for local businesses. Typography, layout, and visual hierarchy still shape the interfaces and systems I build, and every feature I ship gets an accessibility pass. As tech lead on Docker\u2019s agent app, I built a shadcn + Tailwind proof of concept that influenced the design system team\u2019s choice of Radix UI, which settled a company-\u2060wide debate over component frameworks.',
   },
 ] satisfies { slug: string; label: string; poster: string; period: string; headline: string; detail: string }[];
 

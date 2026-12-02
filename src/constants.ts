@@ -25,7 +25,7 @@ export const statements = [
     period: 'Docker, frontend platform',
     headline: 'A twelve-⁠month plan for the monorepo behind Docker’s web apps.',
     detail:
-      'When a Staff engineer left, the framework under all five production web apps lost its owner. Nobody asked, so I mapped ownership across the monorepo, flagged the security-\u2060critical auth and IAM surfaces resting on one engineer, and wrote a five-\u2060phase plan to pay down an estimated 15 to 25 engineer-\u2060hours a week of structural debt. Leadership responded by creating a Front-\u2060end Web Platform Chapter, which I help run. I also own the Agent Catalog\u2019s infrastructure, from Terraform to Docker Hub publishing.',
+      'When a Staff engineer left, the framework under all five production web apps lost its owner. Nobody asked, so I mapped ownership across the monorepo, flagged the security-\u2060critical auth and IAM surfaces resting on one engineer, and wrote a five-\u2060phase plan to pay down an estimated 15 to 25 engineer-\u2060hours a week of structural debt. Leadership responded by creating a Front-\u2060end Web Platform Chapter, which I help run.',
   },
   {
     ...navItems.review,
@@ -33,7 +33,7 @@ export const statements = [
     period: 'Docker',
     headline: 'AI code review on 100+ repositories.',
     detail:
-      'Created docker-\u2060agent-\u2060action, rolled it out across Docker engineering, and open-\u2060sourced it under Apache 2.0. Several agents review each PR and leave inline comments, with anti-\u2060hallucination guardrails and a loop that learns from reviewer feedback. Engineers have told me they prefer it to Codex and Copilot. A self-\u2060serve onboarding skill lets any team adopt it. I also reviewed about 468 PRs in FY2025 and mentored engineers on Desktop Insights and Docker Hub in Desktop.',
+      'Created docker-\u2060agent-\u2060action, rolled it out across Docker engineering, and open-\u2060sourced it under Apache 2.0. Several agents review each PR and leave inline comments, with anti-\u2060hallucination guardrails and a loop that learns from reviewer feedback. Engineers have told me they prefer it to Codex and Copilot. A self-\u2060serve onboarding skill lets any team adopt it. Beyond the action, I own the Agent Catalog\u2019s infrastructure, from Terraform to Docker Hub publishing. I also reviewed about 468 PRs in FY2025 and mentored engineers on Desktop Insights and Docker Hub in Desktop.',
   },
   {
     ...navItems.gordon,

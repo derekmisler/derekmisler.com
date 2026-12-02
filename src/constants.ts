@@ -68,7 +68,7 @@ export const intro = [
   { text: ' at ' },
   { text: 'Docker', href: 'https://www.docker.com' },
   {
-    text: ', in TypeScript, React, and Go. That reaches past the UI, from single sign-\u2060on in Go across four repos owned by other teams to the AI code review that runs on 100+ repositories. 15+ years shipping production systems, and these days setting technical direction across teams.',
+    text: ', in TypeScript, React, and Go. That reaches past the UI, from single sign-\u2060on in Go across four repos owned by other teams to the AI code review that runs on 100+ repositories. 15+ years shipping production systems, setting technical direction across teams.',
   },
 ] satisfies { text: string; strong?: boolean; href?: string }[];
 

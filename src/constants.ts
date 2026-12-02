@@ -49,7 +49,7 @@ export const statements = [
     period: 'Patreon 2022 to 2023, Cadre 2020 to 2022, Transfix 2016 to 2020',
     headline: '55% lower LCP at Patreon.',
     detail:
-      'Led the front-\u2060end workstream of a full migration from Flask to Next.js, with better developer experience, TypeScript and documentation, and modern testing. Built its rollout guardrails (percentage-\u2060based feature flags, alerting, dashboards) and created \u201cFront-\u2060End 101\u201d onboarding for new engineers. Before that, senior engineer to tech lead at Cadre, and first front-\u2060end engineer to Staff-\u2060level lead at Transfix, where I also led the mobile team.',
+      'Led the front-\u2060end workstream of a full migration from Flask to Next.js, with better developer experience, TypeScript and documentation, and modern testing. Built its rollout guardrails (percentage-\u2060based feature flags, alerting, dashboards) and created \u201cFront-\u2060End 101\u201d onboarding for new engineers. Before that, senior engineer to tech lead at Cadre, and first front-\u2060end engineer to Staff-\u2060level lead at Transfix, where I also led the mobile team and worked heavily in the Java backend behind its apps.',
   },
   {
     ...navItems.design,
@@ -315,8 +315,9 @@ export const currentCareers = [
       'Evolved web stack from Rails → Aurelia → React/Redux; developed internal library for web, mobile, and shared NPM modules.',
       'Implemented CI/CD with CircleCI, defined linting/testing standards, and led creation of internal component library.',
       'Rebuilt public site from WordPress to Jade templates, later migrating to 11ty.js.',
+      'Later worked heavily in the Java backend behind the mobile apps.',
     ],
-    resume: [0, 2],
+    resume: [0, 4],
     link: 'https://transfix.io',
   },
 ] satisfies Experience[];

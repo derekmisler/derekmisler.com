@@ -307,7 +307,7 @@ export const currentCareers = [
   },
   {
     location: 'Transfix',
-    title: 'Staff Front-End/Mobile Engineer',
+    title: 'Staff Full-Stack/Mobile Engineer',
     startDate: 'Jan 2016',
     endDate: 'Mar 2020',
     accomplishments: [

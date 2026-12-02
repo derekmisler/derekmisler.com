@@ -62,8 +62,8 @@ export const statements = [
 ] satisfies { slug: string; label: string; poster: string; period: string; headline: string; detail: string }[];
 
 export const intro = [
-  { text: 'Full-\u2060stack engineer', strong: true },
-  { text: ', strongest on the front end, building ' },
+  { text: 'Full-\u2060stack engineer and front-\u2060end specialist', strong: true },
+  { text: ' building ' },
   { text: 'AI governance and agent tooling', strong: true },
   { text: ' at ' },
   { text: 'Docker', href: 'https://www.docker.com' },
@@ -83,9 +83,9 @@ export const fullName = `${firstName} ${lastName}`;
 export const jobTitle = 'Senior Software Engineer';
 
 // SEO
-export const title = 'Staff-Level Full-Stack Engineer | Front-End Depth | AI Agent Tooling | Accessibility';
+export const title = 'Staff-Level Full-Stack Engineer & Front-End Specialist | AI Agent Tooling | Accessibility';
 export const description =
-  'Full-stack engineer at Docker based in Arlington, VA, strongest on the front end. I lead frontend work on AI Governance and also ship Go and Terraform. I led Gordon 2.0, Docker\u2019s AI assistant for millions of Desktop users, and created the AI code review that runs on 100+ Docker repositories. React, TypeScript, Go, and accessibility-first practices.';
+  'Full-stack engineer and front-end specialist at Docker, based in Arlington, VA. I lead frontend work on AI Governance and also ship Go and Terraform. I led Gordon 2.0, Docker\u2019s AI assistant for millions of Desktop users, and created the AI code review that runs on 100+ Docker repositories. React, TypeScript, Go, and accessibility-first practices.';
 
 // Social
 export const socialId = 'derekmisler';
@@ -106,7 +106,7 @@ export const agentLink = { href: '/llms.txt', label: 'For AI agents' };
 export const recruiterNote = {
   intro: 'Hi. If a recruiter sent you here, you found the easy version: no PDF to parse.',
   pitch: [
-    'Full-stack engineer with 15+ years of experience, strongest on the front end, building AI governance and agent tooling at Docker. Staff-level lead at Transfix before that.',
+    'Full-stack engineer and front-end specialist with 15+ years of experience, building AI governance and agent tooling at Docker. Staff-level lead at Transfix before that.',
     'Sole frontend lead on one of Docker\u2019s top priorities; moved the team from behind schedule to ahead of it.',
     'Created the AI code review platform that runs on 100+ Docker repositories (multi-agent review, inline comments, feedback learning, anti-hallucination guardrails), and open-sourced it.',
     'Led Gordon 2.0, Docker\u2019s AI assistant in Docker Desktop, shipped to millions of Docker Desktop users.',

@@ -143,6 +143,7 @@ export const skills = [
       'REST API Design',
       'Performance Optimization',
       'Scalable UI Patterns',
+      'Distributed Systems',
     ],
   ],
   [
@@ -166,6 +167,7 @@ export const skills = [
       'Prompt Engineering',
       'Agent Security & Guardrails',
       'AI-Powered Developer Tools',
+      'Claude Code',
     ],
   ],
   [
@@ -174,6 +176,7 @@ export const skills = [
       'Developer Experience',
       'Prototyping',
       'Testing Strategy',
+      'Design Reviews',
       'CI/CD Workflows',
       'Observability-Driven Iteration',
       'Production Readiness',
@@ -204,6 +207,7 @@ export const tools = [
     [
       'OpenAI API',
       'Claude API',
+      'Claude Code',
       'Tool Calling',
       'Agentic Workflows',
       'LLM Orchestration',

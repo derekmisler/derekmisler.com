@@ -140,7 +140,7 @@ export const skills = [
       'Design Systems',
       'Monorepo Architecture',
       'Platform DX',
-      'API Design',
+      'REST API Design',
       'Performance Optimization',
       'Scalable UI Patterns',
     ],
@@ -317,7 +317,7 @@ export const currentCareers = [
     endDate: 'Mar 2020',
     accomplishments: [
       'First front-\u2060end engineer; established web and mobile architecture, rebuilding Android/iOS apps in React Native.',
-      'Evolved web stack from Rails → Aurelia → React/Redux; developed internal library for web, mobile, and shared NPM modules.',
+      'Evolved web stack from Rails → Aurelia → React/Redux; developed REST APIs, plus an internal library for web, mobile, and shared NPM modules.',
       'Implemented CI/CD with CircleCI, defined linting/testing standards, and led creation of internal component library.',
       'Rebuilt public site from WordPress to Jade templates, later migrating to 11ty.js.',
       'Built a cross-\u2060functional team of engineers and designers; later worked heavily in the apps\u2019 Java backend.',

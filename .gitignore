@@ -60,3 +60,4 @@ pnpm-debug.log*
 # claude
 !AGENTS.md
 !CLAUDE.md
+.claude/settings.local.json

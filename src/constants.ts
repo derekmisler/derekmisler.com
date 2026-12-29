@@ -126,7 +126,7 @@ export const recruiterNote = {
  */
 export const highlights = [
   'Senior engineer at Docker working across team lines: led Gordon 2.0, Docker\u2019s AI assistant for millions of Desktop users; sole front-\u2060end lead on AI Governance; creator of the agentic AI code review platform used by 100+ repositories; and author of the front-\u2060end monorepo\u2019s twelve-\u2060month technical plan.',
-  'Sole owner of Docker\u2019s Agent Catalog infrastructure: AWS S3 through Terraform, CI/CD, CloudFront invalidation, and Docker Hub publishing.',
+  'Sole owner of Docker\u2019s cloud-\u2060native Agent Catalog infrastructure: AWS S3 through Terraform, CI/CD, CloudFront invalidation, and Docker Hub publishing.',
   'Led Patreon\u2019s migration to Next.js and a modern front-\u2060end platform, reducing LCP by 55% while preserving rollout safety and accessibility.',
   'First front-\u2060end engineer and later Staff-\u2060level lead at Transfix, defining web + mobile architecture, shared libraries, and engineering standards.',
   'Blend strong design craft (typography, layout, interaction) with 15+ years of engineering to ship inclusive, polished product surfaces reliably.',
@@ -139,10 +139,12 @@ export const skills = [
       'Front-End Architecture',
       'Design Systems',
       'Monorepo Architecture',
-      'Platform DX',
-      'API Design',
-      'Performance Optimization',
+      'Cloud-Native',
+      'REST API Design',
       'Scalable UI Patterns',
+      'Platform DX',
+      'Performance Optimization',
+      'Distributed Systems',
     ],
   ],
   [
@@ -166,6 +168,7 @@ export const skills = [
       'Prompt Engineering',
       'Agent Security & Guardrails',
       'AI-Powered Developer Tools',
+      'Claude Code',
     ],
   ],
   [
@@ -174,6 +177,7 @@ export const skills = [
       'Developer Experience',
       'Prototyping',
       'Testing Strategy',
+      'Design Reviews',
       'CI/CD Workflows',
       'Observability-Driven Iteration',
       'Production Readiness',
@@ -204,6 +208,7 @@ export const tools = [
     [
       'OpenAI API',
       'Claude API',
+      'Claude Code',
       'Tool Calling',
       'Agentic Workflows',
       'LLM Orchestration',
@@ -317,7 +322,7 @@ export const currentCareers = [
     endDate: 'Mar 2020',
     accomplishments: [
       'First front-\u2060end engineer; established web and mobile architecture, rebuilding Android/iOS apps in React Native.',
-      'Evolved web stack from Rails → Aurelia → React/Redux; developed internal library for web, mobile, and shared NPM modules.',
+      'Evolved web stack from Rails → Aurelia → React/Redux; developed REST APIs, plus an internal library for web, mobile, and shared NPM modules.',
       'Implemented CI/CD with CircleCI, defined linting/testing standards, and led creation of internal component library.',
       'Rebuilt public site from WordPress to Jade templates, later migrating to 11ty.js.',
       'Built a cross-\u2060functional team of engineers and designers; later worked heavily in the apps\u2019 Java backend.',

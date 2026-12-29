@@ -18,7 +18,7 @@ pnpm cursor         # Regenerate src/styles/kinetic-cursor.css (per-theme cursor
 pnpm subset-font <Recursive_VF.ttf>  # Rebuild the two Recursive woff2 files in public/fonts/
 ```
 
-The resume PDF is generated locally and committed, never in `pnpm build`. Rerun `pnpm resume` after changing `src/constants.ts`. Each role's `resume` array picks which accomplishments the one-page PDF shows. Each PDF assumes white paper and takes its text, rule and accent colors from that theme in `kinetic-theme.css`; the Resume link swaps to the active theme's PDF.
+The resume PDF is generated locally and committed, never in `pnpm build`. Rerun `pnpm resume` after changing `src/constants.ts`. Each role's `resume` array picks which accomplishments the one-page PDF shows. Each PDF assumes white paper and takes its text, rule and accent colors from that theme in `kinetic-theme.css`; the Resume link swaps to the active theme's PDF. By default `pnpm resume` uses the Chrome already installed on the machine. Where Chrome can't be installed, like a cloud Linux container, install `@sparticuz/chromium` in a scratch folder outside this repo and point `PUPPETEER_EXECUTABLE_PATH` at a small wrapper script that runs its Chromium with `--no-sandbox --headless=shell`. Never add it to `package.json`: its npm binary is Linux x64 only, so it won't run on macOS.
 
 ### Code Quality
 
